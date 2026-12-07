@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RM SCHOOL | Admissions Open</title>
+<style>
+body{margin:0;font-family:Arial;background:#f5f7fb;color:#172554}
+header{background:#10234d;color:white;text-align:center;padding:35px 15px}
+header h1{font-size:38px;margin:10px}
+.hero{text-align:center;padding:65px 20px;background:white}
+.hero h2{font-size:32px}
+.btn{display:inline-block;background:#d5a52a;color:#10234d;padding:14px 25px;text-decoration:none;border-radius:8px;font-weight:bold;margin:10px}
+section{text-align:center;padding:35px 20px}
+footer{background:#10234d;color:white;text-align:center;padding:25px}
+</style>
+</head>
+<body>
+<header>
+<h1>RM SCHOOL</h1>
+<p>Education • Excellence • Future</p>
+</header>
+<div class="hero">
+<h2>Admissions Open!</h2>
+<p>Give Your Child a Bright Future</p>
+<p>Admissions from Pre-KG to Class 9</p>
+<a class="btn" href="tel:9611196521">Call for Admission</a>
+<a class="btn" href="https://wa.me/919611196521">WhatsApp Us</a>
+</div>
+<section>
+<h2>Welcome to RM SCHOOL</h2>
+<p>Building Knowledge, Character and Confidence.</p>
+<h2>Classes Offered</h2>
+<p>Pre-KG | LKG | UKG | Classes 1 to 9</p>
+</section>
+<section>
+<h2>Visit Our School</h2>
+<a class="btn" href="https://maps.app.goo.gl/HPLagjZfJWbAazzH8">Get Directions</a>
+</section>
+<footer>
+<p>RM SCHOOL</p>
+<p>Contact: 9611196521</p>
+</footer>
+</body>
+</html>
